@@ -12,8 +12,8 @@ This is an EDA software for superconducting quantum circuits.
 ## Layout design
 The basic function is to write Python scripts to design GDS files. It is lightly dependent on the package GDSFactpry.
 
-### 2D calculators
-Equations are valuable resources for making a design. 2D calculators use simplified models to generate a initial design that you can work on.
+### 2D calculators 
+Equations are valuable resources for making a design. 2D calculators use simplified models to generate a initial design that you can work on. 
 
 ### Auto-router
 Not all parts of a chip need careful design. Just focusing on the important parts, and auto-router will do the rest.
